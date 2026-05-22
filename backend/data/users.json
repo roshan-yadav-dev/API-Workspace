@@ -1,0 +1,24 @@
+{
+    "users": [
+        {
+            "username": "Roshan",
+            "email": "roshan@test.com",
+            "password": "$2b$12$uXaI59VXBPMnAdMCbMXqS.PA1ACWd2c6cENrSIkv7Q2YJ.9zCsvqG"
+        },
+        {
+            "username": "Roshan",
+            "email": "roshan@gmail.com",
+            "password": "$2b$12$zLYJ2y/tzA6dYRHcUeCKDOIyUVHvkw78L7Qm1uZaWToEdtANeKerC"
+        },
+        {
+            "username": "Ravan",
+            "email": "rohan@gmail.com",
+            "password": "$2b$12$1qs0eHKdIgn/vDRCewDFmORcMfqlYooKQgAqZiWfn6eaa4hRHQo2i"
+        },
+        {
+            "username": "Arvind",
+            "email": "arvind@gmail.com",
+            "password": "$2b$12$aBLzB5lDRr0po8BRTRd6nOjO5L9WAxZQozvI04lXH1AynIZ6YHUqK"
+        }
+    ]
+}
